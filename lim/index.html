@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>임혜림 | 서비스기획 포트폴리오</title>
+<meta name="description" content="9년차 서비스기획자 임혜림 포트폴리오">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="임혜림 | 서비스기획 포트폴리오">
+<meta property="og:description" content="9년차 서비스기획자 임혜림 포트폴리오">
+<meta property="og:url" content="https://limlim1013-monica.github.io/lim/">
+<meta property="og:image" content="https://limlim1013-monica.github.io/images/slide-01.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --blue: #0000ED; --ink: #1F1F1F; --title: #5B5B5B; --text: #444; --muted: #6B6B6B;
+    --line: #DADCE4; --panel: #F4F6FB; --lav: #E3DEFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { font-family: Pretendard, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; color: var(--text); line-height: 1.6; background: #fff; word-break: keep-all; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  button { font-family: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  ::selection { background: var(--lav); color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+  .lb :focus-visible { outline-color: #fff; }
+
+  /* nav */
+  header.nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font-weight: 800; color: var(--ink); font-size: 15px; }
+  nav ul { display: flex; gap: 26px; list-style: none; font-size: 15px; font-weight: 500; color: var(--muted); }
+  nav a { transition: color .15s; }
+  nav a:hover { color: var(--blue); }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; align-items: end; padding: 72px 0; border-bottom: 2px solid var(--ink); }
+  .hero h1 { font-size: clamp(30px, 4.2vw, 50px); line-height: 1.3; letter-spacing: -.025em; font-weight: 900; color: var(--title); text-wrap: balance; }
+  .hero h1 em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 58%, var(--lav) 58%); white-space: nowrap; }
+  .hero .lead { font-size: 16.5px; }
+  .hero .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; font-size: 15px; font-weight: 700; }
+  .hero .links a { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border: 1px solid var(--blue); border-radius: 8px; color: var(--blue); background: #fff; transition: background-color .15s, color .15s; }
+  .hero .links a:hover { background: var(--panel); }
+  .hero .links a.pdf { background: var(--blue); color: #fff; }
+  .hero .links a.pdf:hover { background: #0000B8; }
+
+  section { padding: 80px 0 0; }
+  .sec-title { font-size: 22px; font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.3; margin-bottom: 8px; }
+
+  /* 숫자로 보는 성과 */
+  .tbl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin-top: 4px; }
+  .tbl div { display: flex; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .tbl b { font-size: 26px; font-weight: 900; color: var(--blue); letter-spacing: -.02em; min-width: 4.2em; font-variant-numeric: tabular-nums; }
+  .tbl span { font-size: 14.5px; }
+
+  /* 경력 */
+  .car { display: grid; grid-template-columns: 150px 220px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .car .when { color: var(--muted); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+  .car h3 { color: var(--ink); font-size: 18px; font-weight: 700; }
+  .car .role { color: var(--muted); font-size: 14px; }
+  .car ul { list-style: none; display: grid; gap: 2px; }
+
+  /* 대표 프로젝트 */
+  details { border-bottom: 1px solid var(--line); }
+  summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 110px 1fr 150px 28px; gap: 20px; align-items: baseline; padding: 24px 0; }
+  summary::-webkit-details-marker { display: none; }
+  summary .yr { font-size: 14.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  summary h3 { font-size: clamp(20px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.02em; line-height: 1.35; transition: color .15s; }
+  summary:hover h3 { color: var(--blue); }
+  summary .key { display: block; font-size: 15px; font-weight: 500; color: var(--text); letter-spacing: 0; margin-top: 4px; }
+  summary .org { font-size: 14.5px; color: var(--muted); }
+  summary .pm { font-size: 22px; color: var(--ink); line-height: 1; justify-self: end; transition: transform .2s; }
+  details[open] summary .pm { transform: rotate(45deg); }
+  .open { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; padding: 4px 0 40px 130px; }
+  .thumb { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; aspect-ratio: 16 / 9; align-self: start; background: var(--panel); cursor: zoom-in; padding: 0; width: 100%; transition: border-color .15s; }
+  .thumb:hover { border-color: var(--blue); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .open p { font-size: 15.5px; margin-bottom: 14px; }
+  .open h4 { font-size: 13.5px; color: var(--ink); margin: 14px 0 4px; }
+  .open ul { padding-left: 1.1em; font-size: 15px; display: grid; gap: 2px; }
+  .view-btn { margin-top: 14px; font-size: 14.5px; font-weight: 700; color: var(--blue); background: none; border: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; padding: 0; }
+  .view-btn:hover { text-decoration-thickness: 2px; }
+  .pchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .pc { font: inherit; font-size: 13.5px; color: var(--text); background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; transition: border-color .15s; }
+  .pc b { color: var(--ink); font-size: 13.5px; }
+  .pc:hover { border-color: var(--blue); }
+  .pc.on { background: var(--lav); border-color: var(--lav); cursor: default; }
+
+  /* PPT 슬라이드 보기 */
+  .slides-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+  .slides-head .sec-title { margin-bottom: 0; }
+  .slides-head .cnt { font-weight: 500; color: var(--muted); font-size: 15px; margin-left: 8px; }
+  .slides-nav { display: flex; gap: 8px; flex-shrink: 0; }
+  .slides-nav button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; transition: border-color .15s, color .15s; }
+  .slides-nav button:hover:not(:disabled) { border-color: var(--blue); color: var(--blue); }
+  .slides-nav button:disabled { opacity: .35; cursor: default; }
+  .gallery { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: #C9CCE6 transparent; }
+  .gallery::-webkit-scrollbar { height: 8px; }
+  .gallery::-webkit-scrollbar-thumb { background: #C9CCE6; border-radius: 4px; }
+  .gallery button { flex: 0 0 300px; scroll-snap-align: start; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--panel); cursor: zoom-in; padding: 0; position: relative; aspect-ratio: 16 / 9; transition: border-color .15s; }
+  .gallery button img { width: 100%; height: 100%; object-fit: cover; }
+  .gallery button:focus-visible { outline-offset: -2px; border-radius: 10px; }
+  .gallery button span { position: absolute; left: 8px; top: 8px; background: rgba(0,0,0,.6); color: #fff; font-size: 12px; font-weight: 700; padding: 2px 7px; border-radius: 6px; font-variant-numeric: tabular-nums; }
+  .gallery button:hover { border-color: var(--blue); }
+
+  /* lightbox */
+  .lb { position: fixed; inset: 0; background: rgba(10,12,30,.92); display: none; align-items: center; justify-content: center; z-index: 100; padding: 56px 72px; }
+  .lb.open-lb { display: flex; }
+  .lb img { max-height: 100%; max-width: 100%; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+  .lb .ctl { position: absolute; background: rgba(255,255,255,.12); color: #fff; border: 0; width: 48px; height: 48px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; transition: background-color .15s; }
+  .lb .ctl:focus-visible { border-radius: 50%; }
+  .lb .ctl:hover { background: rgba(255,255,255,.25); }
+  .lb .prev { left: 14px; top: 50%; transform: translateY(-50%); } .lb .next { right: 14px; top: 50%; transform: translateY(-50%); }
+  .lb .close { right: 14px; top: 10px; }
+  .lb .count { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: #cfd3e6; font-size: 14px; font-variant-numeric: tabular-nums; }
+
+  footer { padding: 56px 0 64px; margin-top: 80px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
+  footer a:hover { color: var(--blue); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 24px; padding: 44px 0 48px; }
+    section { padding-top: 64px; }
+    .tbl { grid-template-columns: 1fr; }
+    .car { grid-template-columns: 1fr; gap: 4px; }
+    summary { grid-template-columns: 1fr 28px; gap: 4px 12px; }
+    summary .yr, summary h3, summary .org { grid-column: 1; }
+    summary .pm { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+    .open { grid-template-columns: 1fr; padding-left: 0; gap: 20px; }
+    .gallery button { flex-basis: 260px; }
+  }
+  @media (max-width: 640px) {
+    nav ul { gap: 16px; font-size: 14px; }
+    .brand { display: none; }
+    header.nav .wrap { justify-content: flex-start; height: 52px; }
+    .gallery button { flex-basis: 78%; }
+    .slides-nav { display: none; }
+    .lb { padding: 64px 8px; }
+    .lb .prev, .lb .next { top: auto; bottom: 8px; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html, .gallery { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+  @media print {
+    header.nav, .lb, .view-btn, #slides, .hero .links { display: none !important; }
+    section { padding-top: 28px; }
+    details { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">임혜림 · 서비스기획</a>
+    <nav><ul>
+      <li><a href="#summary">성과</a></li>
+      <li><a href="#career">경력</a></li>
+      <li><a href="#projects">프로젝트</a></li>
+      <li><a href="#slides">슬라이드</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+  <div class="hero">
+    <h1>고객의 불편을 <em>사업 성과</em>로 연결하는 9년차 서비스기획자, 임혜림입니다</h1>
+    <div class="lead">
+      <p>금융·헬스케어·커머스·교육 도메인에서 신규 사업 발굴부터 플랫폼 구축, 운영과 디지털 마케팅까지 서비스 전 과정을 리딩했습니다. 데이터로 문제를 정의하고, 이해관계자를 조율해 일정 안에 결과를 만듭니다.</p>
+      <div class="links">
+        <a href="mailto:limlim1013@naver.com">limlim1013@naver.com</a>
+        <a href="../hyelim_portfolio_2026.pdf" download="임혜림_서비스기획_포트폴리오_2026.pdf" class="pdf">포트폴리오 PDF</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="summary">
+  <div class="wrap">
+    <h2 class="sec-title">숫자로 보는 성과</h2>
+    <div class="tbl">
+      <div><b>174%</b><span>SOL ETF 메인 개편 후 방문자 수 증가</span></div>
+      <div><b>193%</b><span>펀드·ETF 상품 페이지 체류시간 증가</span></div>
+      <div><b>175%</b><span>행복두끼 챌린지 시즌2 목표 금액 달성</span></div>
+      <div><b>6.4만 명</b><span>바슈롬 앱 런칭 후 신규 가입자</span></div>
+      <div><b>80억 원</b><span>아발론교육 신사업 매출 달성</span></div>
+      <div><b>70%↓</b><span>계약관리시스템 도입 후 처리시간 단축</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="career">
+  <div class="wrap">
+    <h2 class="sec-title">경력</h2>
+    <div class="car">
+      <div class="when">2026.02 – 2026.09</div>
+      <div><h3>에임넥스트</h3><div class="role">사업기획2팀 · 과장</div></div>
+      <ul>
+        <li>시장·경쟁사 분석으로 신규 사업 후보 10건 발굴, 우선 추진 과제 3건 선정</li>
+        <li>사업 타당성 검토 자료 6건 작성, 신규 서비스 2건 투자 승인에 기여</li>
+        <li>WBS 관리로 주요 과제 15건 중 14건 일정 내 완료</li>
+        <li>서비스 운영 프로세스 4개 구축·개선으로 평균 처리 시간 35% 단축</li>
+      </ul>
+    </div>
+    <div class="car">
+      <div class="when">2021.08 – 2024.12</div>
+      <div><h3>신한자산운용</h3><div class="role">DT/마케팅 기획실 · 과장</div></div>
+      <ul>
+        <li>신한자산운용·SOL ETF 디지털 플랫폼 설계·구축 및 운영</li>
+        <li>디지털 플랫폼 방문자 수 증가 (신한자산운용 138%, SOL ETF 174%)</li>
+        <li>펀드·ETF 상품 페이지 체류시간 193% 증가</li>
+        <li>유튜브 구독자 3.7만, 카카오 채널 구독자 2.7만 확보</li>
+      </ul>
+    </div>
+    <div class="car">
+      <div class="when">2020.03 – 2021.07</div>
+      <div><h3>넥스트컬쳐</h3><div class="role">서비스기획운영팀 · 대리</div></div>
+      <ul>
+        <li>행복두끼 챌린지 시즌1 142%, 시즌2 175% 목표 금액 달성</li>
+        <li>에너지 관리 시스템 구축·운영 후 매출 127% 증가</li>
+        <li>바슈롬 앱 런칭 후 신규 가입자 6.4만 명 달성</li>
+        <li>롯데 음료학교 신제품 '까늉' 펀딩 232% 달성</li>
+      </ul>
+    </div>
+    <div class="car">
+      <div class="when">2019.06 – 2020.03</div>
+      <div><h3>그로브소프트</h3><div class="role">플랫폼기획운영팀 · 대리</div></div>
+      <ul>
+        <li>홈씨씨 디지털 플랫폼 서비스 만족도 4.62점 (5점 만점)</li>
+        <li>아모레퍼시픽몰 앱 설치 후 첫 사용 7일 유지율 45%</li>
+        <li>삼성 글로벌 MBA 교육 플랫폼 기획, 직원 2,800명 수료</li>
+      </ul>
+    </div>
+    <div class="car">
+      <div class="when">2014.01 – 2016.12</div>
+      <div><h3>아발론교육</h3><div class="role">서비스기획운영팀 · 주임</div></div>
+      <ul>
+        <li>신사업 추진 후 매출 약 80억 원, 연평균 사용자 3.5만 명 달성</li>
+        <li>계약관리시스템 구축으로 계약 처리 시간 평균 70% 이상 단축</li>
+        <li>데이터 분석 기반 상품 개선으로 온라인 상품 영업이익 150% 증가</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="sec-title">대표 프로젝트</h2>
+    <div id="projectList"></div>
+  </div>
+</section>
+
+<section id="slides">
+  <div class="wrap">
+    <div class="slides-head">
+      <h2 class="sec-title">포트폴리오 슬라이드 미리보기</h2>
+      <div class="slides-nav">
+        <button type="button" id="galPrev" aria-label="이전 슬라이드 목록">‹</button>
+        <button type="button" id="galNext" aria-label="다음 슬라이드 목록">›</button>
+      </div>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">임혜림 Hyelim, Lim · 서비스기획 · <a href="mailto:limlim1013@naver.com">limlim1013@naver.com</a></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="슬라이드 보기">
+  <button class="ctl close" aria-label="닫기" data-act="close">×</button>
+  <button class="ctl prev" aria-label="이전 슬라이드" data-act="prev">‹</button>
+  <img id="lbImg" alt="">
+  <button class="ctl next" aria-label="다음 슬라이드" data-act="next">›</button>
+  <div class="count" id="lbCount"></div>
+</div>
+
+<script>
+const SHOW = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61];
+const img = n => `../images/slide-${String(n).padStart(2, '0')}.jpg?v=202612241200`;
+const num = n => SHOW.indexOf(n) + 1; // 화면에 보이는 번호는 갤러리 순서(1부터 연속)
+
+const projects = [
+  { period: '2026', org: '에임넥스트', title: 'FreyaX · 전용 밴드 연동 여성 헬스케어 앱',
+    one: '전용 웨어러블 중심 사업안을 201명 수요조사로 검증해 App-first로 전환하고, 밴드 연동 앱 화면과 연동 정책을 기획했습니다.',
+    problem: ['전용 웨어러블(CHANDA 밴드) 중심 사업안의 시장성이 검증되지 않음'],
+    role: ['1·2차 수요조사 설계·배포·분석, TF 보고', '앱 상세 요구정의·회원가입 정책·의사결정 관리표 작성', '밴드 페어링·연결 실패 케이스 정의, 메인·라이프로그·리포트 화면 기획, 밴드 연동 TS/TC 관리', '밴드 홈·알림·설정 화면설계서 작성(알림 조건·진동·화면 전환), 디자인 결과물 검토'],
+    outcome: ['타겟 웨어러블 실사용률 20.0%, 앱·워치 연동 선호 68.7%를 근거로 App-first 진입안 제안', '전용 기기는 2단계로 분리해 개발 범위와 리스크 축소'],
+    slides: [7, 8, 9, 10, 11, 12, 13, 14],
+    group: 'FreyaX 외 2건 · 디지털 헬스케어 사업 기획', mainShort: '웨어러블 앱 사업 검증',
+    related: [{ name: '솜즈', short: '진료 연동 설계', slides: [15, 16] }, { name: 'Snoozz', short: '사업 재개 제안', slides: [17, 18] }] },
+  { period: '2021–2024', org: '신한자산운용', title: '신한자산운용 디지털 플랫폼',
+    one: '6개 부서 심층 인터뷰로 요구사항을 정의하고, Admin과 법적 의무 공시까지 포함해 플랫폼을 구축했습니다.',
+    problem: ['상품 정보 탐색이 어렵고, 법적 의무 공시·민원·콘텐츠 관리 체계가 노후화'],
+    role: ['2주간 6개 부서 심층 인터뷰, 문제 카테고리화와 메뉴 속성 정의', 'IA 설계, PC·MO·Admin UI/UX 기획', '테스트케이스 정의·검수, 운영 배포 관리'],
+    outcome: ['디지털 플랫폼 방문자 수 138% 증가', '민원 신청·법적 의무 공시 메뉴로 개인정보·법적 이슈 예방'],
+    slides: [19, 20, 21, 22, 23, 24, 25] },
+  { period: '2021–2024', org: '신한자산운용', title: 'SOL ETF 브랜드·플랫폼',
+    one: 'ETF 브랜드 구상부터 플랫폼 구축·운영까지 수행하고, 증권사 시장 정보 API를 연동했습니다.',
+    problem: ['고객과 신한 ETF를 연결할 매체와 브랜드가 없어 상품 인지도가 낮음'],
+    role: ['SOL ETF 브랜드 구상, 플랫폼 구축 프로젝트 기획·관리', '증권사 시장 정보 API 연동, 상품 상세 정보 기획', '메인 UI/UX 개선'],
+    outcome: ['메인 개편 후 방문자 수 174% 증가', '펀드·ETF 상품 페이지 체류시간 193% 증가'],
+    slides: [26, 27, 28, 29, 30, 31] },
+  { period: '2020–2021', org: '넥스트컬쳐', title: 'SK행복나래 행복두끼 챌린지',
+    one: '개인·기업·지자체가 함께하는 매칭 기부 플랫폼과 배달 주문 플랫폼 내 기부 결제 서비스를 기획했습니다.',
+    problem: ['복지 사각지대 아동 상당수가 지자체로부터 하루 1끼만 지원받음'],
+    role: ['캠페인 기획 및 성과 분석', '요기요 앱 기부 결제 서비스 플로우·화면 설계', '기부 내역 DB 저장으로 연말정산 공제 지원'],
+    outcome: ['시즌1 142%, 시즌2 175% 목표 금액 달성'],
+    slides: [35, 36, 37, 38, 39, 40] },
+  { period: '2020–2021', org: '넥스트컬쳐', title: '바슈롬 모바일 앱',
+    one: '전화 주문에 의존하던 오프라인 렌즈 구매 흐름을 앱 예약 서비스로 바꾸고, 구축부터 출시·운영까지 수행했습니다.',
+    problem: ['렌즈 수령까지 최소 6일, 안경원 주문 착오로 인한 손실 비용 발생'],
+    role: ['구매 Flow 개선안·화면설계서·프로토타입 기획', '회원 DB 개설과 보안 강화로 고객 정보 유출 방지', '마이 안경원·나의 시력·나의 렌즈·렌즈 예약 기능 정의'],
+    outcome: ['렌즈 수령 기간 평균 6일 → 3일로 단축', '앱 런칭 후 신규 가입자 6.4만 명 달성·유지'],
+    slides: [41, 42, 43, 44, 45, 46, 47, 48] },
+  { period: '2019', org: '그로브소프트', title: 'KCC 홈씨씨인테리어 구축',
+    one: '견적부터 온라인·매장 회원 통합까지, 인테리어 브랜드 홈페이지의 요구사항과 정책을 설계했습니다.',
+    problem: ['견적 결과가 금액 하나로만 노출되고, 온라인 회원 약 10만 명과 매장 회원이 따로 관리됨'],
+    role: ['Kick-off·요건협의로 견적·회원·메뉴 3대 과제 도출, 1·2차 오픈 범위 구분', '간편견적 4단계와 Front·관리자 화면설계서 작성', '회원·포인트·이벤트 요구사항 52건 ID 단위 정의, 온라인·매장 회원 통합 프로세스 설계'],
+    outcome: ['오픈 후 서비스 만족도 4.62점 (5점 만점)', '요구사항 52건 중 48건 수용으로 개발 범위 합의'],
+    slides: [49, 50, 51, 52, 53] },
+  { period: '2014–2016', org: '아발론교육', title: '아발론 가맹관리시스템 · 계약·가맹비·교재배송',
+    one: '가맹 계약부터 가맹비 정기과금·세금계산서 발행, 교재배송까지 Admin 운영 흐름과 정책을 설계했습니다.',
+    problem: ['가맹 승인 이후 계약·가맹비를 관리할 기준과 화면이 없어 계약 상태와 과금 이력을 한눈에 확인하기 어려움'],
+    role: ['계약·과금·미납·해지 정책 정의, Admin·파트너 사이트 화면설계서(88p) 작성', '효성 CMS·스마트로 정기과금, 센드빌 세금계산서 연동 정의', '교재배송 이용권 구매·신청부터 지역총판 출고, 캠퍼스 지급까지 흐름과 Admin 화면설계서(53p) 작성'],
+    outcome: ['계약관리시스템 도입으로 계약 처리시간 평균 70% 이상 단축'],
+    slides: [54, 55, 56, 57, 58, 59, 60] }
+];
+const list = document.getElementById('projectList');
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const li = arr => '<ul>' + arr.map(x => `<li>${esc(x)}</li>`).join('') + '</ul>';
+projects.forEach((p, i) => {
+  const el = document.createElement('details');
+  if (i === 0) el.open = true;
+  el.innerHTML = `
+    <summary>
+      <span class="yr">${p.period}</span>
+      <h3>${esc(p.group || p.title)}<span class="key">${esc(p.outcome[0])}</span></h3>
+      <span class="org">${esc(p.org)}</span>
+      <span class="pm" aria-hidden="true">+</span>
+    </summary>
+    <div class="open">
+      <button type="button" class="thumb" data-slides="${p.slides.join(',')}" aria-label="${esc(p.title)} 슬라이드 보기">
+        <img src="${img(p.slides[0])}" alt="${esc(p.title)} 대표 슬라이드" loading="lazy">
+      </button>
+      <div>
+        ${p.related ? `<div class="pchips"><span class="pc on"><b>FreyaX</b>${esc(p.mainShort)}</span>${p.related.map(x => `<button type="button" class="pc" data-slides="${x.slides.join(',')}"><b>${esc(x.name)}</b>${esc(x.short)} ›</button>`).join('')}</div>` : ''}
+        <p>${esc(p.one)}</p>
+        <h4>문제</h4>${li(p.problem)}
+        <h4>담당업무</h4>${li(p.role)}
+        <h4>성과</h4>${li(p.outcome)}
+        <button type="button" class="view-btn" data-slides="${p.slides.join(',')}">슬라이드 ${p.slides.length}장 보기</button>
+      </div>
+    </div>`;
+  list.appendChild(el);
+});
+
+const gallery = document.getElementById('gallery');
+for (const n of SHOW) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.dataset.slides = SHOW.join(',');
+  b.dataset.start = n;
+  b.setAttribute('aria-label', `슬라이드 ${num(n)} 크게 보기`);
+  b.innerHTML = `<img src="${img(n)}" alt="슬라이드 ${num(n)}" loading="lazy"><span>${num(n)}</span>`;
+  gallery.appendChild(b);
+}
+const galPrev = document.getElementById('galPrev'), galNext = document.getElementById('galNext');
+function galState() {
+  galPrev.disabled = gallery.scrollLeft <= 2;
+  galNext.disabled = gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 2;
+}
+galPrev.addEventListener('click', () => gallery.scrollBy({ left: -gallery.clientWidth * 0.9 }));
+galNext.addEventListener('click', () => gallery.scrollBy({ left: gallery.clientWidth * 0.9 }));
+gallery.addEventListener('scroll', galState, { passive: true });
+window.addEventListener('resize', galState);
+galState();
+
+// lightbox
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCount = document.getElementById('lbCount');
+let seq = [], pos = 0, lastFocus = null;
+const isOpen = () => lb.classList.contains('open-lb');
+function show() {
+  lbImg.src = img(seq[pos]); lbImg.alt = `슬라이드 ${num(seq[pos])}`;
+  lbCount.textContent = seq.length === SHOW.length ? `${pos + 1} / ${seq.length}` : `${pos + 1} / ${seq.length}  ·  슬라이드 ${num(seq[pos])}`;
+  if (seq.length > 1) [1, -1].forEach(d => { new Image().src = img(seq[(pos + d + seq.length) % seq.length]); });
+}
+function open(slides, start) { lastFocus = document.activeElement; seq = slides; pos = Math.max(0, seq.indexOf(start)); show(); lb.classList.add('open-lb'); document.body.style.overflow = 'hidden'; lb.querySelector('.close').focus(); }
+function close() { lb.classList.remove('open-lb'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+function step(d) { pos = (pos + d + seq.length) % seq.length; show(); }
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-slides]');
+  if (t && !lb.contains(t)) { const s = t.dataset.slides.split(',').map(Number); open(s, Number(t.dataset.start || s[0])); return; }
+  const a = e.target.closest('[data-act]');
+  if (a) { ({ close, prev: () => step(-1), next: () => step(1) })[a.dataset.act](); return; }
+  if (e.target === lb) close();
+});
+document.addEventListener('keydown', e => {
+  if (!isOpen()) return;
+  if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+  else if (e.key === 'Tab') {
+    const f = [...lb.querySelectorAll('button')], i = f.indexOf(document.activeElement);
+    e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+  }
+});
+let touchX = null;
+lb.addEventListener('touchstart', e => { touchX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+lb.addEventListener('touchend', e => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX; touchX = null;
+  if (Math.abs(dx) > 48) step(dx < 0 ? 1 : -1);
+}, { passive: true });
+</script>
+</body>
+</html>
